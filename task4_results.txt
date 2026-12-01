@@ -1,0 +1,112 @@
+C
+PS C:\Users\Archana\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\F4753A24F78165CB905BBFB88911124FDF52894B\transfers\2026-48> 
+PS C:\Users\Archana\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\F4753A24F78165CB905BBFB88911124FDF52894B\transfers\2026-48>  c:; cd 'c:\Users\Archana\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\F4753A24F78165CB905BBFB88911124FDF52894B\transfers\2026-48'; & 'C:\Users\Archana\AppData\Local\Programs\Python\Python313\python.exe' 'c:\Users\Archana\.vscode\extensions\ms-python.debugpy-2026.6.0-win32-x64\bundled\libs\debugpy\launcher' '53828' '--' 'C:\Users\Archana\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\LocalState\sessions\F4753A24F78165CB905BBFB88911124FDF52894B\transfers\2026-48\task4.py' 
+ROAD ACCIDENT DATA ANALYSIS
+---------------------------
+
+Dataset columns:
+['ID', 'Source', 'Severity', 'Start_Time', 'End_Time', 'Start_Lat', 'Start_Lng', 'End_Lat', 'End_Lng', 'Distance(mi)', 'Description', 'Street', 'City', 'County', 'State', 'Zipcode', 'Country', 'Timezone', 'Airport_Code', 'Weather_Timestamp', 'Temperature(F)', 'Wind_Chill(F)', 'Humidity(%)', 'Pressure(in)', 'Visibility(mi)', 'Wind_Direction', 'Wind_Speed(mph)', 'Precipitation(in)', 'Weather_Condition', 'Amenity', 'Bump', 'Crossing', 'Give_Way', 'Junction', 'No_Exit', 'Railway', 'Roundabout', 'Station', 'Stop', 'Traffic_Calming', 'Traffic_Signal', 'Turning_Loop', 'Sunrise_Sunset', 'Civil_Twilight', 'Nautical_Twilight', 'Astronomical_Twilight']
+
+Detected Columns:
+Weather: Weather_Condition
+Road: None
+Time: Start_Time
+Latitude: Start_Lat
+Longitude: Start_Lng
+Severity: Severity
+
+Loading dataset in chunks...
+Processed records: 100000
+Processed records: 200000
+Processed records: 300000
+Processed records: 400000
+Processed records: 500000
+Processed records: 600000
+Processed records: 700000
+Processed records: 800000
+Processed records: 900000
+Processed records: 1000000
+Processed records: 1100000
+Processed records: 1200000
+Processed records: 1300000
+Processed records: 1400000
+Processed records: 1500000
+Processed records: 1600000
+Processed records: 1700000
+Processed records: 1800000
+Processed records: 1900000
+Processed records: 2000000
+Processed records: 2100000
+Processed records: 2200000
+Processed records: 2300000
+Processed records: 2400000
+Processed records: 2500000
+Processed records: 2600000
+Processed records: 2700000
+Processed records: 2800000
+Processed records: 2900000
+Processed records: 3000000
+Processed records: 3100000
+Processed records: 3200000
+Processed records: 3300000
+Processed records: 3400000
+Processed records: 3500000
+Processed records: 3600000
+Processed records: 3700000
+Processed records: 3800000
+Processed records: 3900000
+Processed records: 4000000
+Processed records: 4100000
+Processed records: 4200000
+Processed records: 4300000
+Processed records: 4400000
+Processed records: 4500000
+Processed records: 4600000
+Processed records: 4700000
+Processed records: 4800000
+Processed records: 4900000
+Processed records: 5000000
+Processed records: 5100000
+Processed records: 5200000
+Processed records: 5300000
+Processed records: 5400000
+Processed records: 5500000
+Processed records: 5600000
+Processed records: 5700000
+Processed records: 5800000
+Processed records: 5900000
+Processed records: 6000000
+Processed records: 6100000
+Processed records: 6200000
+Processed records: 6300000
+Processed records: 6400000
+Processed records: 6500000
+Processed records: 6600000
+Processed records: 6700000
+Processed records: 6800000
+Processed records: 6900000
+Processed records: 7000000
+Processed records: 7100000
+Processed records: 7200000
+Processed records: 7300000
+Processed records: 7400000
+Processed records: 7500000
+Processed records: 7600000
+Processed records: 7700000
+Processed records: 7728394
+
+Dataset loaded and analyzed successfully!
+
+Accidents by Weather Condition:
+Weather_Condition
+Fair                2560802.0
+Mostly Cloudy       1016195.0
+Cloudy               817082.0
+Clear                808743.0
+Partly Cloudy        698972.0
+Overcast             382866.0
+Light Rain           352957.0
+Scattered Clouds     204829.0
+Unknown              173459.0
+Light Snow           128680.0
+dtype: float64
